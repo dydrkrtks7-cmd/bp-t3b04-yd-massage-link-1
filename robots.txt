@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://ahyeon-fullsalon-note.best-hapjeong-pub.xyz/sitemap.xml
+Sitemap: https://ahyeon-fullsalon-note.best-hapjeong-pub.xyz/sitemap-pages.xml
